@@ -3,8 +3,8 @@
 I’m a Computer Engineering student exploring different domains of AI — Machine Learning, Deep Learning, NLP, Speech, and Medical Imaging.  
 Right now, I’m working on research-driven and real-world projects to deepen my understanding and grow as an AI engineer.
 
-- 🎓 B.Tech Computer Engineering student at CHARUSAT (CGPA: 9.79/10)
-- 💼 Research Intern at LTRC, IIIT Hyderabad
+- 🎓 B.Tech Computer Engineering student at CHARUSAT (CGPA: 9.81/10)
+- 💼 Ex. Research Intern at LTRC, IIIT Hyderabad
 - 🌱 Deepening my expertise in  in NLP, LLMs, Speech, and GenAI
 - 🚀 Currently working in Speech Technology
 - 🧩 Strong in Problem Solving & Analytical Thinking  
