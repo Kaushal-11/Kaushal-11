@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=200&section=header&text=Kaushal%20Bhanderi&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20Speech%20%26%20NLP%20%7C%20LLM%20Alignment&descAlignY=55&descSize=18" width="100%"/>
-
 <a href="https://kaushal-bhanderi.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Building+intelligent+speech+%26+language+systems;Researching+LLM+Alignment+and+Interpretability;AI+Engineer+%7C+NLP+%7C+Speech+Tech+%7C+GenAI" alt="Typing SVG" />
 </a>
